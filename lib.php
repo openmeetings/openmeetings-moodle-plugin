@@ -266,7 +266,7 @@ function update_om_room_obj(&$meeting, $gateway) {
  * Delete OM DB record from everywhere.
  *
  * @param int $id - OM activity ID
- * @return bool - if operation was succesful
+ * @return bool - if operation was successful
  */
 function openmeetings_delete_instance($id) {
     global $DB;
